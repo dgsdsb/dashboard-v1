@@ -1,0 +1,92 @@
+[
+  {
+    "mes": "2024-02",
+    "empresa": "Matriz",
+    "patrimonio_liquido": 5390000
+  },
+  {
+    "mes": "2024-02",
+    "empresa": "Filial 1",
+    "patrimonio_liquido": 3528000
+  },
+  {
+    "mes": "2024-02",
+    "empresa": "Filial 2",
+    "patrimonio_liquido": 2842000
+  },
+  {
+    "mes": "2024-03",
+    "empresa": "Matriz",
+    "patrimonio_liquido": 5456000
+  },
+  {
+    "mes": "2024-03",
+    "empresa": "Filial 1",
+    "patrimonio_liquido": 3571200
+  },
+  {
+    "mes": "2024-03",
+    "empresa": "Filial 2",
+    "patrimonio_liquido": 2876800
+  },
+  {
+    "mes": "2024-04",
+    "empresa": "Matriz",
+    "patrimonio_liquido": 5522000
+  },
+  {
+    "mes": "2024-04",
+    "empresa": "Filial 1",
+    "patrimonio_liquido": 3614400
+  },
+  {
+    "mes": "2024-04",
+    "empresa": "Filial 2",
+    "patrimonio_liquido": 2911600
+  },
+  {
+    "mes": "2024-05",
+    "empresa": "Matriz",
+    "patrimonio_liquido": 5588000
+  },
+  {
+    "mes": "2024-05",
+    "empresa": "Filial 1",
+    "patrimonio_liquido": 3657600
+  },
+  {
+    "mes": "2024-05",
+    "empresa": "Filial 2",
+    "patrimonio_liquido": 2946400
+  },
+  {
+    "mes": "2024-06",
+    "empresa": "Matriz",
+    "patrimonio_liquido": 5654000
+  },
+  {
+    "mes": "2024-06",
+    "empresa": "Filial 1",
+    "patrimonio_liquido": 3700800
+  },
+  {
+    "mes": "2024-06",
+    "empresa": "Filial 2",
+    "patrimonio_liquido": 2981200
+  },
+  {
+    "mes": "2024-07",
+    "empresa": "Matriz",
+    "patrimonio_liquido": 5720000
+  },
+  {
+    "mes": "2024-07",
+    "empresa": "Filial 1",
+    "patrimonio_liquido": 3744000
+  },
+  {
+    "mes": "2024-07",
+    "empresa": "Filial 2",
+    "patrimonio_liquido": 3016000
+  }
+]
